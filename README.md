@@ -127,6 +127,7 @@ curl -fsSL https://raw.githubusercontent.com/Egrom92/lark/main/uninstall.sh | ba
 
 - [2pic](https://eglibyte.ee/ru/2pic.html) — скриншоты и видео с экрана
 - [Oops](https://eglibyte.ee/ru/oops.html) — исправляет текст, набранный не в той раскладке
+- [Täpp](https://eglibyte.ee/ru/tapp.html) — эстонские буквы ü õ ö ä в английской раскладке
 - [Peekaboo](https://eglibyte.ee/ru/peekaboo.html) — прячет лишние значки в строке меню
 - [Magpie](https://eglibyte.ee/ru/magpie.html) — помнит всё, что вы копировали
 
